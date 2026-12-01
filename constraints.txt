@@ -1,0 +1,7 @@
+# Pinned transitive versions. Changing a pin here changes what the
+# test suite actually runs against, so it belongs in any cache key
+# that claims to describe the installed dependency set.
+attrs==24.2.0
+referencing==0.35.1
+rpds-py==0.20.0
+jsonschema-specifications==2023.12.1
